@@ -1,0 +1,90 @@
+@charset "utf-8";
+/* CSS Document */
+nav a {
+color: #444;
+text-decoration: none;
+margin: 0 10px;
+font-weight: bold;
+}
+body {
+    font-family: "Tajawal", sans-serif;
+    background-color: #fff9fb;
+    color: #333;
+    direction: rtl;
+    text-align: center;
+}
+
+header {
+background-color: #ffcce0;
+padding: 15px;
+}
+
+.logo {
+font-size: 26px;
+font-weight: bold;
+margin: 0;
+}
+
+.hero {
+background-color: #ffeaf2;
+padding: 40px 20px;
+}
+
+.hero .btn {
+display: inline-block;
+margin-top: 15px;
+padding: 10px 20px;
+background-color: #ff9ecb;
+color: white;
+border-radius: 20px;
+text-decoration: none;
+}
+
+.gallery {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 15px;
+padding: 20px;
+}
+
+.card {
+background-color: white;
+border-radius: 12px;
+width: 250px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+padding: 10px;
+}
+
+.price {
+color: #d63384;
+font-weight: bold;
+}
+
+.form-card {
+background: white;
+border-radius: 12px;
+padding: 20px;
+box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+width: 90%;
+max-width: 400px;
+margin: auto;
+}
+
+input, textarea, select {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border-radius: 8px;
+border: 1px solid #ffd6e0;
+}
+
+.btn {
+background-color: #ff9ecb;
+border: none;
+color: white;
+padding: 10px 20px;
+border-radius: 20px;
+margin-top: 10px;
+cursor: pointer;
+}
